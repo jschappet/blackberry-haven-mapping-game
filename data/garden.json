@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "living-room-garden",
+  "units": "in",
+  "frame": {
+    "origin": "Left inside threshold corner, facing out into the garden",
+    "positiveX": "Right along the threshold",
+    "positiveY": "Out into the garden",
+    "positiveZ": "Up"
+  },
+  "spawn": {
+    "landmark": "living-room-door",
+    "position": "center of threshold",
+    "status": "design"
+  },
+  "landmarks": [
+    {
+      "id": "living-room-door",
+      "type": "threshold",
+      "insideWidth": 35,
+      "status": "measured"
+    },
+    {
+      "id": "first-plank",
+      "type": "tread",
+      "construction": "wood plank on concrete block supports",
+      "topZ": -6.5,
+      "offsetY": null,
+      "status": "partially_measured"
+    },
+    {
+      "id": "second-plank",
+      "type": "tread",
+      "topZ": null,
+      "offsetY": null,
+      "status": "observed_unmeasured"
+    },
+    {
+      "id": "third-plank",
+      "type": "tread",
+      "topZ": null,
+      "offsetY": null,
+      "status": "observed_unmeasured"
+    },
+    {
+      "id": "wall-planters",
+      "type": "planter_group",
+      "locationNote": "Along the wall",
+      "position": null,
+      "status": "observed_unmeasured"
+    },
+    {
+      "id": "wrought-iron-bench",
+      "type": "bench",
+      "locationNote": "Along the wall",
+      "position": null,
+      "status": "observed_unmeasured"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# Private field references: never commit raw maps, photos, or addresses.
+/local-reference/
+/.DS_Store
