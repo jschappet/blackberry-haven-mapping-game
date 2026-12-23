@@ -17,8 +17,13 @@ Take one measurement, place the object in the game, and see whether it feels rig
 
 ## Try the doorway prototype
 
-Run `python3 -m http.server 8000 --bind 127.0.0.1` from the checkout, then open
-[the prototype](http://127.0.0.1:8000/prototype/). Use WASD, the arrows, or the
+From the checkout, start the local preview with Node (no npm install needed):
+
+```sh
+node server.mjs
+```
+
+Open [the prototype](http://127.0.0.1:8000/prototype/). The preview only listens on this computer. Leave the terminal open while you play and press Ctrl+C to stop it. If the port is busy, try `PORT=8001 node server.mjs` and open the URL printed in the terminal. Use WASD, the arrows, or the
 on-screen buttons. Start in the living room, walk up through the middle opening
 into the garden, then turn back and return inside.
 
