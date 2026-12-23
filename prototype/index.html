@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Through the Garden Door · Blackberry Haven</title>
+<style>
+*{box-sizing:border-box} body{margin:0;background:#f4f1e8;color:#243c2f;font:16px system-ui,sans-serif}
+main{max-width:540px;margin:auto;padding:18px} h1{font:700 clamp(1.7rem,6vw,2.5rem) Georgia,serif;margin:.35em 0}
+p{margin:.55em 0} canvas{display:block;width:100%;max-height:55vh;object-fit:contain;background:#e7e3d7;border-radius:12px}
+footer{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px}
+#pad{display:grid;grid-template-columns:repeat(3,45px);gap:4px}
+button{min-height:40px;border:1px solid #a9b3a7;border-radius:8px;background:#fff;color:inherit;font:inherit;padding:4px 10px;touch-action:none}
+button:focus-visible{outline:3px solid #397457} .hint{font-size:.88rem;color:#425747}
+</style>
+<main>
+  <h1>Through the Garden Door</h1>
+  <p id="status" role="status">Loading the garden…</p>
+  <canvas id="scene" width="440" height="500" aria-label="Top-down garden and living room with a shared doorway"></canvas>
+  <footer><button id="reset">Back inside</button>
+  <div id="pad" aria-label="Walking controls">
+    <span></span><button type="button" data-key="arrowup" aria-label="Walk toward garden">↑</button><span></span>
+    <button type="button" data-key="arrowleft" aria-label="Walk left">←</button>
+    <button type="button" data-key="arrowdown" aria-label="Walk toward living room">↓</button>
+    <button type="button" data-key="arrowright" aria-label="Walk right">→</button>
+  </div></footer>
+  <p class="hint">Walk with WASD, arrow keys, or the buttons. This is a top-down layout test, not a survey. Only the door width and first tread drop are measured.</p>
+</main>
+<script src="walk.js" defer></script>
+<script src="view.js" defer></script>
